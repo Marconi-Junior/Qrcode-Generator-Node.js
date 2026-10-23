@@ -15,3 +15,5 @@ const promptQRCode = [
 ]
 
 export default promptQRCode
+
+// Teste para fazer o commit
